@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-fb3d2f98-07b-grammarly-ai-ch.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_fb3d2f98-07b"
 
 [env.preview]
 name = "shipsite-site-prj-fb3d2f98-07b-grammarly-ai-ch-preview"
@@ -41,6 +42,12 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-fb3d2f98-07b-grammarly-ai-ch.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_fb3d2f98-07b"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "grammarly-ai-checker-preview-db"
+database_id = "09430168-3f71-46eb-86d9-0bfeb8b2caed"
 
 [env.production]
 name = "shipsite-site-prj-fb3d2f98-07b-grammarly-ai-ch"
@@ -61,3 +68,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-fb3d2f98-07b-grammarly-ai-ch.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_fb3d2f98-07b"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "grammarly-ai-checker-db"
+database_id = "f51e621c-e4bd-4ef4-baa7-1e3e154f8e25"

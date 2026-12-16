@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS shipsite_sessions (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, token TEXT NOT NULL UNIQUE, created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_sessions_token ON shipsite_sessions(token);
+CREATE INDEX IF NOT EXISTS idx_sessions_user ON shipsite_sessions(user_id);
+CREATE TABLE IF NOT EXISTS shipsite_users (id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT, created_at INTEGER NOT NULL, last_sign_in_at INTEGER);
+CREATE TABLE IF NOT EXISTS shipsite_subscriptions (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, plan TEXT NOT NULL, status TEXT NOT NULL, current_period_end INTEGER, created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_subscriptions_user ON shipsite_subscriptions(user_id);
+CREATE TABLE IF NOT EXISTS shipsite_payments (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, amount_cents INTEGER NOT NULL, currency TEXT NOT NULL, status TEXT NOT NULL, created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_payments_user ON shipsite_payments(user_id);
+CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, email TEXT NOT NULL, message TEXT NOT NULL, created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_contact_created ON shipsite_contact_messages(created_at);

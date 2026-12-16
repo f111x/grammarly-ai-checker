@@ -67,6 +67,11 @@
       "id": "contact",
       "title": "Contact",
       "body": "Questions about this policy are welcome through the [contact form](/contact/). For what each plan costs and includes, see the [pricing page](/pricing/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
