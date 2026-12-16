@@ -9,25 +9,7 @@ import { useState } from "react";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor, type UiStrings } from "@/lib/ui-strings";
 
-type NavItem = { label: string; href: string };
-type GroupItem = { label: string; href: string };
-
-/** The chrome-only slice of the site config, read defensively so a field the
- * config gains or drops can never break the header. */
-type ChromeConfig = {
-  brandName?: string;
-  nav?: NavItem[];
-  navGroups?: Record<string, GroupItem[]>;
-  navMore?: GroupItem[];
-  headerActions?: { label: string; href: string; primary?: boolean }[];
-  footerGroups?: { title: string; links: { label: string; href: string }[] }[];
-  footerNote?: string;
-  footerLegalLinks?: { label: string; href: string }[];
-  footerPoweredBy?: { label: string; href: string } | null;
-  footerCopyright?: string;
-  description?: string;
-  signIn?: { enabled?: boolean };
-};
+type NavEntry = { label: string; href: string };
 
 const brandMark = (
   <svg
@@ -64,6 +46,13 @@ function currentPath(pathname: string, href: string): "page" | undefined {
   return here === target ? "page" : undefined;
 }
 
+/** The logo the config paints; the drawn check mark stands in only when the
+ * config carries no logo of its own. */
+function brandImage(logo: string | null | undefined) {
+  if (!logo) return null;
+  return <img className="brand-logo" src={logo} alt="" width={30} height={30} />;
+}
+
 export function SiteHeader({
   config,
   strings,
@@ -71,18 +60,19 @@ export function SiteHeader({
   config: SiteConfig;
   strings: UiStrings;
 }) {
-  const c = config as unknown as ChromeConfig;
   const pathname = usePathname() ?? "/";
   const [open, setOpen] = useState(false);
-  const links = c.nav ?? [];
-  const groups = Object.entries(c.navGroups ?? {});
-  const more = c.navMore ?? [];
-  const actions = c.headerActions ?? [];
-  const signEnabled = c.signIn?.enabled === true;
+  const brand = config.brandName ?? strings.chrome.brand;
+  const logo = brandImage(config.brandLogo);
+  const nav: NavEntry[] = config.nav ?? [];
+  const navGroups: { label: string; items: NavEntry[] }[] =
+    config.navGroups ?? [];
+  const headerActions: NavEntry[] = config.navMore ?? [];
+  const footerHint = footerHint(strings);
 
   const navRow = (
     <>
-      {links.map((item) => (
+      {nav.map((item) => (
         <Link
           key={item.href}
           href={item.href}
@@ -92,11 +82,11 @@ export function SiteHeader({
           {item.label}
         </Link>
       ))}
-      {groups.map(([label, items]) => (
-        <span key={label} className="nav-group">
-          <span className="nav-group-label">{label}</span>
+      {navGroups.map((group) => (
+        <span key={group.label} className="nav-group">
+          <span className="nav-group-label">{group.label}</span>
           <span className="nav-group-items">
-            {items.map((item) => (
+            {group.items.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -109,7 +99,7 @@ export function SiteHeader({
           </span>
         </span>
       ))}
-      {more.map((item) => (
+      {headerActions.map((item) => (
         <Link
           key={item.href}
           href={item.href}
@@ -125,47 +115,33 @@ export function SiteHeader({
   return (
     <header className="site-header">
       <div className="site-container site-header-row">
-        <Link href="/" className="brand" aria-label={`${c.brandName ?? strings.chrome.brand} — home`}>
-          {brandMark}
-          <span className="brand-name">{c.brandName ?? strings.chrome.brand}</span>
+        <Link href="/" className="brand" aria-label={`${brand} — home`}>
+          {logo ?? brandMark}
+          <span className="brand-name">{brand}</span>
         </Link>
 
         <nav className="site-nav" aria-label={strings.chrome.nav}>
           {navRow}
         </nav>
 
-        <div className="site-header-actions">
-          {signEnabled && (
-            <Link href="/api/auth/google/start" className="ss-secondary header-signin">
-              {strings.chrome.signIn}
-            </Link>
-          )}
-          {actions.map((action) => (
-            <Link
-              key={action.href}
-              href={action.href}
-              className={action.primary ? "ss-primary" : "ss-secondary"}
-            >
-              {action.label}
-            </Link>
-          ))}
-          <button
-            type="button"
-            className="menu-toggle"
-            aria-expanded={open}
-            aria-controls="site-menu"
-            onClick={() => setOpen((v) => !v)}
-          >
-            <span className="sr-only">{open ? strings.chrome.menuClose : strings.chrome.menuOpen}</span>
-            <span className="menu-bars" aria-hidden="true" />
-          </button>
-        </div>
+        <button
+          type="button"
+          className="menu-toggle"
+          aria-expanded={open}
+          aria-controls="site-menu"
+          onClick={() => setOpen((value) => !value)}
+        >
+          <span className="sr-only">
+            {open ? strings.chrome.menuClose : strings.chrome.menuOpen}
+          </span>
+          <span className="menu-bars" aria-hidden="true" />
+        </button>
       </div>
 
       {open && (
         <nav id="site-menu" className="site-menu" aria-label={strings.chrome.nav}>
           <div className="site-menu-inner">
-            {links.map((item) => (
+            {nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -176,8 +152,8 @@ export function SiteHeader({
                 {item.label}
               </Link>
             ))}
-            {groups.map(([label, items]) =>
-              items.map((item) => (
+            {navGroups.map((group) =>
+              group.items.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
@@ -188,7 +164,7 @@ export function SiteHeader({
                 </Link>
               )),
             )}
-            {more.map((item) => (
+            {headerActions.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -198,7 +174,7 @@ export function SiteHeader({
                 {item.label}
               </Link>
             ))}
-            <p className="site-menu-brand">{label_footerHint(strings)}</p>
+            <p className="site-menu-brand">{footerHint}</p>
           </div>
         </nav>
       )}
@@ -206,7 +182,7 @@ export function SiteHeader({
   );
 }
 
-function label_footerHint(strings: UiStrings): string {
+function footerHint(strings: UiStrings): string {
   return strings.tool.readyLabel;
 }
 
@@ -217,19 +193,18 @@ export function SiteFooter({
   config: SiteConfig;
   strings: UiStrings;
 }) {
-  const c = config as unknown as ChromeConfig;
-  const groups = c.footerGroups ?? [];
-  const legal = c.footerLegalLinks ?? [];
-  const poweredBy = c.footerPoweredBy ?? null;
+  const logo = brandImage(config.brandLogo);
+  const groups = config.footerGroups ?? [];
+  const tagline = strings.chrome.footerTagline;
   const year = new Date().getFullYear();
 
   return (
     <footer className="site-footer">
       <div className="site-container site-footer-grid">
         <div className="site-footer-brand">
-          <span className="brand">{brandMark}</span>
-          <span className="brand-name">{c.brandName ?? strings.chrome.brand}</span>
-          <p className="site-footer-tagline">{strings.chrome.footerTagline}</p>
+          <span className="brand">{logo ?? brandMark}</span>
+          <span className="brand-name">{config.brandName ?? strings.chrome.brand}</span>
+          <p className="site-footer-tagline">{tagline}</p>
         </div>
         {groups.map((group) => (
           <nav key={group.title} className="site-footer-col" aria-label={group.title}>
@@ -247,29 +222,8 @@ export function SiteFooter({
         ))}
       </div>
       <div className="site-container site-footer-smallprint">
-        <p>{c.footerNote}</p>
-        <p className="site-footer-legal">
-          {legal.map((link, index) => (
-            <span key={link.href}>
-              {index > 0 && <span className="legal-sep"> · </span>}
-              <Link href={link.href} className="site-footer-link">
-                {link.label}
-              </Link>
-            </span>
-          ))}
-        </p>
-        <p>
-          {(c.footerCopyright ?? strings.chrome.copyright)
-            .split("{year}")
-            .join(String(year))}
-        </p>
-        {poweredBy && (
-          <p>
-            <a href={poweredBy.href} className="site-footer-link">
-              {poweredBy.label}
-            </a>
-          </p>
-        )}
+        {config.footerNote ? <p>{config.footerNote}</p> : null}
+        <p>{strings.chrome.copyright.split("{year}").join(String(year))}</p>
       </div>
     </footer>
   );
