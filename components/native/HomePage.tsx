@@ -301,7 +301,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
 
   return (
     <div className="site-page">
-      <SiteHeader config={config} strings={strings} />
+      <SiteHeader config={config} />
 
       <main id="main" className="site-main">
         <section className="site-container checker-hero" id="checker-tool">
@@ -330,7 +330,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         </div>
       </main>
 
-      <SiteFooter config={config} strings={strings} />
+      <SiteFooter config={config} />
     </div>
   );
 }

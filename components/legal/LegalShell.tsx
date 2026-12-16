@@ -13,7 +13,7 @@ export default function LegalShell({ route, content, config }: NativeRouteProps)
   const sections = content.sections ?? [];
   return (
     <div className="site-page">
-      <SiteHeader config={config} strings={strings} />
+      <SiteHeader config={config} />
 
       <main id="main" className="site-main">
         <section className="site-container legal-hero">
@@ -53,7 +53,7 @@ export default function LegalShell({ route, content, config }: NativeRouteProps)
         </div>
       </main>
 
-      <SiteFooter config={config} strings={strings} />
+      <SiteFooter config={config} />
     </div>
   );
 }

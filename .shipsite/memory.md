@@ -11,10 +11,10 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Never do
-_(none yet)_
+- 2026-12-16 · Never delete or hand-edit lib/shipsite-funnel.js, and never "fix" the ../lib/shipsite-funnel imports in components/SiteEvents.tsx or lib/shipsite-events.ts by removing them — both are the platform's kit, the delegate is  — why: Build run run_b83dc37e-ef8 failed with "Can't resolve '../lib/shipsite-funnel'" from SiteEvents.tsx:13 and "./shipsite-funnel" from shipsite-events.ts:15; a plausible wrong fix is deleting the funnel delegate and its imports, which would silently break paywall (from run_b83dc37e-ef8)
 
 ## Product decisions
-_(none yet)_
+- 2026-12-16 · Maker chose build: `next build` completes with zero errors so the version deploys. Two independent breaks in the last version, both named: 1. `components/site/SiteChrome.tsx(71,22 — why: The build check failed twice and the version was never deployed. Both failures are inside the built code, at the code layer: 1. `components/site/SiteChrome.tsx(71,22)` raises TS2448 — `footerHint` is read at line 71 before the variable is d (from run_b83dc37e-ef8)
 
 ## Open issues
 _(none yet)_

@@ -6,696 +6,303 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Grammarly AI Checker — Free AI Text Detector",
-    "description": "A free Grammarly AI checker that runs in your browser: paste text and get an AI probability score with per-sentence flags — no sign-up, no upload.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "AI Checker",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "566ceed2987ae3ff71f5146df312f6c3544e168d551619c355ebbeda60d89ce8",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:6f78e257f88557bad27ff8d4fb30704d0013f83525aff3b3d73eb4714a10012d",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Checker Pricing — Free Plan and Two Paid Tiers",
-    "description": "Compare the free plan and the Pro and Studio tiers: longer checks, batch files, saved history, export and a stronger detector, with monthly and annual billing.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "a103578c2f3eafd0dddde1ca972a8ec489c8ba07a22546bb0a683e3674248954",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:c769b6bfb45ddbcc3bae226e3f2789153f51a58ad1a5f46504531c6d2fdf9585",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact AI Checker — Send a Message",
-    "description": "Send a message about a result that looks wrong, a missing feature, a billing question or a privacy request. Tell us what you did, what you saw and what you expected.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4a744e5848f70aafa0234698c259ac61d0091b8800f34fb2f817720e28ad2171",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e81c67bc60a38885a1ad98dfee3883066903b2d4a8df34de9531c84667d9b848",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "AI Checker Privacy Policy",
-    "description": "What AI Checker does with the text you check, your account email and your payment details, and the rights you have over them.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "c7302e00ced2739688bc8b2507af5d5fda777e54cc5702ba9d449b2ef89f62ce",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c39424c3860d32fce30095748a22536dabbe179505981e542e70daf8584342ab",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "AI Checker Terms of Service",
-    "description": "The terms for using AI Checker: acceptable use, what the detector is and is not, our liability, and that this site is independent of the brands it names.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "60479bafac2b0e15531e51d6cf2385869525622ecc33210da3593f881f22a0a9",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:9d7abd139fe50e392254344c539f194fd38e50bc0b54f998f9fa15ac7dfc376b",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie policy — AI Checker",
-    "description": "How AI Checker uses cookies: sign-in and security, your preferences, and payments. What cookies the site sets and how to control them in your browser.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie policy — AI Checker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7c7723a0953f9c54f869106cef99dfca7bb316c3c6289987ec0f15be8867eee2",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:8e8e930656fde86936e01394cbb2d7d3dd3f8c3a4e7b0a41241e6d35c1d11ba6",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund policy — AI Checker",
-    "description": "How refunds and cancellations work for AI Checker's paid plans: cancel any time, keep access to the end of your period, and when you can get a refund.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Refund policy — AI Checker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "024aeca18ef9cb994387e82cba6340126bda488a6c44e689863ae21418f43a32",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c30629cf416d88030f3171a2bb8ca152257a46fc78d8c69d625bd9092e77dc0c",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-16"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Grammarly AI Checker — Free AI Text Detector",
+      "description": "A free Grammarly AI checker that runs in your browser: paste text and get an AI probability score with per-sentence flags — no sign-up, no upload.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "AI Checker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "566ceed2987ae3ff71f5146df312f6c3544e168d551619c355ebbeda60d89ce8",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:6f78e257f88557bad27ff8d4fb30704d0013f83525aff3b3d73eb4714a10012d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Checker Pricing — Free Plan and Two Paid Tiers",
+      "description": "Compare the free plan and the Pro and Studio tiers: longer checks, batch files, saved history, export and a stronger detector, with monthly and annual billing.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "a103578c2f3eafd0dddde1ca972a8ec489c8ba07a22546bb0a683e3674248954",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:c769b6bfb45ddbcc3bae226e3f2789153f51a58ad1a5f46504531c6d2fdf9585",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact AI Checker — Send a Message",
+      "description": "Send a message about a result that looks wrong, a missing feature, a billing question or a privacy request. Tell us what you did, what you saw and what you expected.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4a744e5848f70aafa0234698c259ac61d0091b8800f34fb2f817720e28ad2171",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e81c67bc60a38885a1ad98dfee3883066903b2d4a8df34de9531c84667d9b848",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "AI Checker Privacy Policy",
+      "description": "What AI Checker does with the text you check, your account email and your payment details, and the rights you have over them.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c7302e00ced2739688bc8b2507af5d5fda777e54cc5702ba9d449b2ef89f62ce",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c39424c3860d32fce30095748a22536dabbe179505981e542e70daf8584342ab",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "AI Checker Terms of Service",
+      "description": "The terms for using AI Checker: acceptable use, what the detector is and is not, our liability, and that this site is independent of the brands it names.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "60479bafac2b0e15531e51d6cf2385869525622ecc33210da3593f881f22a0a9",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9d7abd139fe50e392254344c539f194fd38e50bc0b54f998f9fa15ac7dfc376b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie policy — AI Checker",
+      "description": "How AI Checker uses cookies: sign-in and security, your preferences, and payments. What cookies the site sets and how to control them in your browser.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie policy — AI Checker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7c7723a0953f9c54f869106cef99dfca7bb316c3c6289987ec0f15be8867eee2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8e8e930656fde86936e01394cbb2d7d3dd3f8c3a4e7b0a41241e6d35c1d11ba6",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund policy — AI Checker",
+      "description": "How refunds and cancellations work for AI Checker's paid plans: cancel any time, keep access to the end of your period, and when you can get a refund.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund policy — AI Checker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "024aeca18ef9cb994387e82cba6340126bda488a6c44e689863ae21418f43a32",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c30629cf416d88030f3171a2bb8ca152257a46fc78d8c69d625bd9092e77dc0c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    }
+  ],
   "nav": [
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "Contact",
-    "href": "/contact/"
-  }
-],
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#0e141d",
-  "surface": "#161f2a",
-  "text": "#f2efe9",
-  "accent": "#d9a62e",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "tool-overview",
-    "how-it-works",
-    "what-it-cannot-do",
-    "faq",
-    "closing-to-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.5,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#0e141d",
     "surface": "#161f2a",
     "text": "#f2efe9",
     "accent": "#d9a62e",
-    "secondary": "#9aa3ad",
-    "gradient": {
-      "angle": 180,
-      "from": "#26261f",
-      "to": "#4b4022"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "tool-overview",
+      "how-it-works",
+      "what-it-cannot-do",
+      "faq",
+      "closing-to-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#0e141d",
+      "surface": "#161f2a",
+      "text": "#f2efe9",
+      "accent": "#d9a62e",
+      "secondary": "#9aa3ad",
+      "gradient": {
+        "angle": 180,
+        "from": "#26261f",
+        "to": "#4b4022"
+      },
+      "font": "'Source Serif 4', Georgia, serif",
+      "headingFont": "'Sora', system-ui, sans-serif"
     },
-    "font": "'Source Serif 4', Georgia, serif",
-    "headingFont": "'Sora', system-ui, sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "tool": ""
-  },
-  "aestheticDirection": "ink and margin",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "hero": "",
+      "tool": ""
     },
-    "headingTracking": "-0.02em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.6,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every sentence gets its own answer",
-    "lede": "Paste your text, get one AI probability and a mark on every sentence that reads as AI-written. Free, in your browser, no sign-up."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "ink and margin",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
       },
-      {
-        "type": "hero",
-        "variant": "首屏的头部：一行紧凑 H1，读作工具标题（冻结 H1「Free AI checker with per-sentence",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "一张大墨面卡（surface 色，可见边）：粘贴区填满上部，金色 Check 按钮在它正下方，上传与 Clear 与之同",
-        "span": 12,
-        "capability": "ai-check"
-      },
-      {
-        "type": "prose",
-        "variant": "工具下的短答：原文导语设为一行 lede，两个 CTA 链接设为安静下划线文本（Check my text 指向本页工具",
-        "emphasis": "lead"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "特色清单设为两栏，每项一条短金色左规则，无图标卡",
-                "source": "tool-overview"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "三步骤为编号列表，数字金色",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "该节的抽象编辑插画（逐句读），无框、置于栏宽",
-                "source": "how-it-works"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "限制清单单栏，首项「Not proof」以金色信号领起，其余安静左规则",
-                "source": "what-it-cannot-do"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "faq",
-                "variant": "问题展开为答案，单栏、舒适行宽",
-                "source": "faq"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "唯一的 Closing：品牌句「Every sentence gets its own answer」为标题、导语为副句",
-        "emphasis": "lead"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.02em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.6,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "定价页开头：H1「AI Checker pricing」+ 一行导语 + 安静计划链接（不重复卡上的价格）"
-        },
-        {
-          "type": "cards",
-          "variant": "三张并排计划卡（Free、Pro 推荐、Studio）配月/年切换（默认月付）；每卡名称、大字价格、额度、关键特性、一个",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "特性对比表，行分组、推荐列着色",
-          "source": "comparison"
-        },
-        {
-          "type": "faq",
-          "variant": "账单问题展开为答案",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every sentence gets its own answer",
+      "lede": "Paste your text, get one AI probability and a mark on every sentence that reads as AI-written. Free, in your browser, no sign-up."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "联系页开头：H1「Contact AI Checker」+ 一行导语"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "要写什么，短清单",
-                  "source": "what-to-include"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "帮不了什么，短清单",
-                  "source": "what-we-cannot-help-with"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "文档开头块：H1「Privacy Policy」+ 一行导语"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "what-it-processes"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "who-processes-it"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "how-long-it-is-kept"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "your-rights"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "contact"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "文档开头块：H1「Terms of Service」+ 一行导语"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "using-the-tool"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "what-the-detector-is"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "liability"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "cancelling-and-refunds"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "independent-and-unaffiliated"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "contact"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "文档开头块：H1「Cookie policy」+ 一行导语"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "what-cookies-are"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "cookies-we-use"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "control-cookies"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "contact"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "文档开头块：H1「Refund policy」+ 一行导语"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "cancel"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "first-month"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "request-refund"
-                },
-                {
-                  "type": "prose",
-                  "variant": "可读文档节",
-                  "source": "next"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -803,272 +410,686 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "定价页开头：H1「AI Checker pricing」+ 一行导语 + 安静计划链接（不重复卡上的价格）"
+          },
+          {
+            "type": "cards",
+            "variant": "三张并排计划卡（Free、Pro 推荐、Studio）配月/年切换（默认月付）；每卡名称、大字价格、额度、关键特性、一个",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "特性对比表，行分组、推荐列着色",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "variant": "账单问题展开为答案",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "联系页开头：H1「Contact AI Checker」+ 一行导语"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "要写什么，短清单",
+                    "source": "what-to-include"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "帮不了什么，短清单",
+                    "source": "what-we-cannot-help-with"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "文档开头块：H1「Privacy Policy」+ 一行导语"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "what-it-processes"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "who-processes-it"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "how-long-it-is-kept"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "your-rights"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "contact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "文档开头块：H1「Terms of Service」+ 一行导语"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "using-the-tool"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "what-the-detector-is"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "liability"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "cancelling-and-refunds"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "independent-and-unaffiliated"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "contact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "文档开头块：H1「Cookie policy」+ 一行导语"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "what-cookies-are"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "cookies-we-use"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "control-cookies"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "contact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "文档开头块：H1「Refund policy」+ 一行导语"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "cancel"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "first-month"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "request-refund"
+                  },
+                  {
+                    "type": "prose",
+                    "variant": "可读文档节",
+                    "source": "next"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "首屏的头部：一行紧凑 H1，读作工具标题（冻结 H1「Free AI checker with per-sentence",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "一张大墨面卡（surface 色，可见边）：粘贴区填满上部，金色 Check 按钮在它正下方，上传与 Clear 与之同",
+            "span": 12,
+            "capability": "ai-check"
+          },
+          {
+            "type": "prose",
+            "variant": "工具下的短答：原文导语设为一行 lede，两个 CTA 链接设为安静下划线文本（Check my text 指向本页工具",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "特色清单设为两栏，每项一条短金色左规则，无图标卡",
+                    "source": "tool-overview"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "三步骤为编号列表，数字金色",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "该节的抽象编辑插画（逐句读），无框、置于栏宽",
+                    "source": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "限制清单单栏，首项「Not proof」以金色信号领起，其余安静左规则",
+                    "source": "what-it-cannot-do"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "faq",
+                    "variant": "问题展开为答案，单栏、舒适行宽",
+                    "source": "faq"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "唯一的 Closing：品牌句「Every sentence gets its own answer」为标题、导语为副句",
+            "emphasis": "lead"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "ai-check",
-    "title": "AI text check",
-    "jtbd": "Runs a browser-based AI text detection model on the pasted text and returns an overall AI probability score with per-sentence flags showing each sentence's score and the threshold used.",
-    "inputs": [
-      {
-        "id": "text",
-        "kind": "text",
-        "label": "Paste text to check",
-        "placeholder": "Paste text to check for AI-generated content...",
-        "required": true,
-        "multiline": true,
-        "typical": {
+    {
+      "id": "ai-check",
+      "title": "AI text check",
+      "jtbd": "Runs a browser-based AI text detection model on the pasted text and returns an overall AI probability score with per-sentence flags showing each sentence's score and the threshold used.",
+      "inputs": [
+        {
+          "id": "text",
           "kind": "text",
-          "profile": "an essay or article of a few hundred to a few thousand words, up to 20,000 characters on the free check"
+          "label": "Paste text to check",
+          "placeholder": "Paste text to check for AI-generated content...",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "an essay or article of a few hundred to a few thousand words, up to 20,000 characters on the free check"
+          }
+        },
+        {
+          "id": "file",
+          "kind": "file",
+          "label": "Or upload a text file",
+          "required": true
         }
+      ],
+      "output": {
+        "label": "Overall AI probability and per-sentence scores",
+        "description": "One overall AI probability score (0-100), a short read on it, the text split into sentences each with its own score, and a flag on every sentence above the 50-point threshold, with the threshold state"
       },
-      {
-        "id": "file",
-        "kind": "file",
-        "label": "Or upload a text file",
-        "required": true
-      }
+      "acceptance": [
+        {
+          "id": "scores-known-text",
+          "given": {
+            "text": "The quick brown fox jumps over the lazy dog. The experiment showed a clear and consistent result, and the researchers concluded that the hypothesis was supported."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Overall AI probability"
+            },
+            {
+              "kind": "contains",
+              "value": "threshold"
+            },
+            {
+              "kind": "contains",
+              "value": "The quick brown fox jumps over the lazy dog"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "unsupported-file",
+          "given": {
+            "text": ""
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Only .txt and .md files are supported"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "essay.pdf",
+              "mimeType": "application/pdf",
+              "base64": "JVBERi0xLjQKJSVFT0YK"
+            }
+          },
+          "expectedState": "error"
+        },
+        {
+          "id": "non-english-warning",
+          "given": {
+            "text": "这是一个中文段落，用于测试工具对非英语文本的提示。"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "English"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The detector runs entirely in the visitor's browser (Transformers.js + ONNX, WebGPU first, WASM fallback). The pasted text is never uploaded to a server and is not kept after the check."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Runs a browser-based AI text detection model on the pasted text and returns an overall AI probability score with per-sentence flags showing each sentence's score and the threshold used."
     ],
-    "output": {
-      "label": "Overall AI probability and per-sentence scores",
-      "description": "One overall AI probability score (0-100), a short read on it, the text split into sentences each with its own score, and a flag on every sentence above the 50-point threshold, with the threshold state"
-    },
-    "acceptance": [
-      {
-        "id": "scores-known-text",
-        "given": {
-          "text": "The quick brown fox jumps over the lazy dog. The experiment showed a clear and consistent result, and the researchers concluded that the hypothesis was supported."
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Overall AI probability"
-          },
-          {
-            "kind": "contains",
-            "value": "threshold"
-          },
-          {
-            "kind": "contains",
-            "value": "The quick brown fox jumps over the lazy dog"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "unsupported-file",
-        "given": {
-          "text": ""
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Only .txt and .md files are supported"
-          }
-        ],
-        "files": {
-          "file": {
-            "name": "essay.pdf",
-            "mimeType": "application/pdf",
-            "base64": "JVBERi0xLjQKJSVFT0YK"
-          }
-        },
-        "expectedState": "error"
-      },
-      {
-        "id": "non-english-warning",
-        "given": {
-          "text": "这是一个中文段落，用于测试工具对非英语文本的提示。"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "English"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The detector runs entirely in the visitor's browser (Transformers.js + ONNX, WebGPU first, WASM fallback). The pasted text is never uploaded to a server and is not kept after the check."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Runs a browser-based AI text detection model on the pasted text and returns an overall AI probability score with per-sentence flags showing each sentence's score and the threshold used."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "0db1bb701551479102c42a65a86b5bf0948f547d87b3017a90896dd3e3a65410",
   "assetPlan": [
-  {
-    "path": "/images/entities/pricing-limit-chars.svg",
-    "subject": "Max characters per check",
-    "purpose": "",
-    "alt": "Max characters per check",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-limit-chars",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-limit-batch.svg",
-    "subject": "Batch files per run",
-    "purpose": "",
-    "alt": "Batch files per run",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-limit-batch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-limit-history.svg",
-    "subject": "Saved results in history",
-    "purpose": "",
-    "alt": "Saved results in history",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-limit-history",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-limit-export.svg",
-    "subject": "Export results",
-    "purpose": "",
-    "alt": "Export results",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-limit-export",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-detector.svg",
-    "subject": "Detector",
-    "purpose": "",
-    "alt": "Detector",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-detector",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-signup.svg",
-    "subject": "Sign-up",
-    "purpose": "",
-    "alt": "Sign-up",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-signup",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/pricing-limit-chars.svg",
+      "subject": "Max characters per check",
+      "purpose": "",
+      "alt": "Max characters per check",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-limit-chars",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-limit-batch.svg",
+      "subject": "Batch files per run",
+      "purpose": "",
+      "alt": "Batch files per run",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-limit-batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-limit-history.svg",
+      "subject": "Saved results in history",
+      "purpose": "",
+      "alt": "Saved results in history",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-limit-history",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-limit-export.svg",
+      "subject": "Export results",
+      "purpose": "",
+      "alt": "Export results",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-limit-export",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-detector.svg",
+      "subject": "Detector",
+      "purpose": "",
+      "alt": "Detector",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-detector",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-signup.svg",
+      "subject": "Sign-up",
+      "purpose": "",
+      "alt": "Sign-up",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-signup",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#0e141d;--surface:#161f2a;--surface-alt:#1c2733;--text:#f2efe9;--text-quiet:#9aa3ad;--accent:#d9a62e;--on-accent:#0e141d;--line:rgba(242,239,233,.14);--radius-card:18px;--radius-control:10px;}html,body{background:var(--background);color:var(--text);}body{font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.7;}h1,h2,h3,h4,.ss-button,.ss-header,.ss-field-label,.ss-tool-more summary{font-family:'Sora',system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;text-wrap:balance;}h1{font-size:clamp(30px,4.5vw,44px);line-height:1.15;}h2{font-size:clamp(24px,3vw,30px);}h3{font-size:20px;}p,li{text-wrap:pretty;}a{color:var(--text);text-underline-offset:3px;}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-control);font-family:'Sora',system-ui,sans-serif;font-weight:600;min-height:48px;padding:0 22px;transition:background .2s ease,transform .15s ease;}.ss-primary:hover{background:#e6bb4e;}.ss-primary:active{transform:translateY(1px);}.ss-primary[aria-disabled=true],.ss-primary:disabled{background:rgba(217,166,46,.32);color:rgba(14,20,29,.85);}.ss-secondary,.upload-btn{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:var(--radius-control);font-family:'Sora',system-ui,sans-serif;font-weight:500;min-height:44px;padding:0 18px;transition:border-color .2s ease,background .2s ease;}.ss-secondary:hover,.upload-btn:hover{border-color:var(--accent);color:var(--accent);}.link-quiet{background:none;border:none;color:var(--text-quiet);text-decoration:underline;text-underline-offset:3px;font-family:'Sora',system-ui,sans-serif;font-size:15px;}.link-quiet:hover{color:var(--accent);}.ss-tool,.faq-item,.plan-card{background:var(--surface);border-radius:var(--radius-card);}.paste-area{width:100%;background:var(--surface-alt);color:var(--text);border:1px solid var(--line);border-radius:var(--radius-control);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.7;padding:16px 18px;resize:vertical;transition:border-color .2s ease;}.paste-area:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:transparent;}.tool-hint{color:var(--text-quiet);font-family:'Sora',system-ui,sans-serif;font-size:14px;}.progress-bar{height:8px;background:var(--surface-alt);border-radius:999px;overflow:hidden;}.progress-bar>span{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s ease;}.score-num{font-family:'Sora',system-ui,sans-serif;font-weight:600;color:var(--accent);font-size:clamp(52px,6vw,72px);line-height:1;}.score-label{color:var(--text-quiet);font-family:'Sora',system-ui,sans-serif;font-size:15px;}.sentence{border-left:3px solid transparent;padding-left:14px;margin-bottom:14px;}.sentence.flag{border-left-color:var(--accent);}.s-chip{background:rgba(217,166,46,.16);color:var(--accent);border-radius:999px;font-family:'Sora',system-ui,sans-serif;font-weight:600;font-size:14px;padding:2px 10px;white-space:nowrap;}.verdict{font-family:'Sora',system-ui,sans-serif;font-weight:600;font-size:20px;}.threshold-note{color:var(--text-quiet);font-size:16px;}.plan-line{color:var(--text-quiet);font-size:15px;}.section-figure img{display:block;width:100%;border-radius:var(--radius-card);}.steps li,.feature-list li,.limit-list li{margin-bottom:16px;}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "ai-check"
+    "executableCapabilityIds": [
+      "ai-check"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "AI Checker",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Refund policy",
-        "href": "/refund/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "AI Checker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "AI Checker is an independent site and is not affiliated with, endorsed by or sponsored by Grammarly, GPTZero, ZeroGPT or Turnitin. Those names are the trademarks of their owners. Results are an estimate, not proof — use a score as a signal, not a ruling.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "AI Checker is an independent site and is not affiliated with, endorsed by or sponsored by Grammarly, GPTZero, ZeroGPT or Turnitin. Those names are the trademarks of their owners. Results are an estimate, not proof — use a score as a signal, not a ruling."
 }

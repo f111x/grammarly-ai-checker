@@ -65,6 +65,7 @@ export type UiStrings = {
     contactSales: string;
     askAbout: (name: string) => string;
     runFree: string;
+    comingSoon: string;
     salesPaused: string;
     limitsAsOf: (date: string) => string;
     checkout: (name: string) => string;
@@ -196,6 +197,7 @@ const en: UiStrings = {
     contactSales: "Contact sales",
     askAbout: (name) => `Ask about ${name}`,
     runFree: "Run a free check",
+    comingSoon: "Coming soon",
     salesPaused:
       "Purchase opens when the site goes on sale. Until then, run a free check — it runs in your browser with no sign-up.",
     limitsAsOf: (date) => `Limits as of ${date}`,

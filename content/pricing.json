@@ -8,33 +8,25 @@
       "label": "Start with Pro",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
+      "action": "link"
     },
     {
       "label": "Get Pro yearly",
       "href": "/pricing/",
       "primary": false,
-      "action": "checkout",
-      "product": "pro-annual",
-      "provider": "stripe"
+      "action": "link"
     },
     {
       "label": "Start with Studio",
       "href": "/pricing/",
       "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
+      "action": "link"
     },
     {
       "label": "Get Studio yearly",
       "href": "/pricing/",
       "primary": false,
-      "action": "checkout",
-      "product": "studio-annual",
-      "provider": "stripe"
+      "action": "link"
     }
   ],
   "sections": [
