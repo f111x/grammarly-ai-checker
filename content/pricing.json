@@ -1,0 +1,268 @@
+{
+  "title": "AI Checker Pricing — Free Plan and Two Paid Tiers",
+  "description": "Compare the free plan and the Pro and Studio tiers: longer checks, batch files, saved history, export and a stronger detector, with monthly and annual billing.",
+  "h1": "AI Checker pricing",
+  "heroText": "Plans for students, teachers and writers who check text before they submit, grade or publish. The free plan runs in your browser; the paid tiers add longer checks, batch files, saved history, export and the strongest detector. Cancel anytime, secure checkout. [Run a free check](/).",
+  "ctas": [
+    {
+      "label": "Start with Pro",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start with Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio-annual",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Five ways to use the checker: a free plan and two paid tiers, each monthly or yearly.",
+      "items": [
+        {
+          "title": "Free — for a quick check",
+          "body": "$0. Runs in your browser with no sign-up and no card, and it never expires. For a fast read before you decide whether a longer check is worth it."
+        },
+        {
+          "title": "Pro — for longer documents",
+          "body": "$1 for your first month, then $9.99 a month (new customers). A stronger verdict on longer documents, with the strongest result you can get in the browser."
+        },
+        {
+          "title": "Pro (yearly) — one bill a year",
+          "body": "$99 a year, about $8.25 a month, save 17% over paying monthly. The same Pro limits, billed once a year."
+        },
+        {
+          "title": "Studio — for teachers and teams",
+          "body": "$19.99 a month. The strongest detector in the set, for the largest batch checks and the longest saved history."
+        },
+        {
+          "title": "Studio (yearly) — one bill a year",
+          "body": "$199 a year, about $16.58 a month, save 17% over paying monthly. The same Studio limits, billed once a year."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare the plans",
+      "body": "What each plan gives you, side by side. The limits and the detector differ between tiers; prices are on the cards above.",
+      "table": {
+        "caption": "What the plans give you",
+        "columns": [
+          "Feature",
+          "Free",
+          "Pro",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Max characters per check",
+              "20,000",
+              "200,000",
+              "400,000"
+            ],
+            "status": "working",
+            "recordKey": "pricing-limit-chars",
+            "observedAt": "2026-12-16",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Batch files per run",
+              "—",
+              "5",
+              "20"
+            ],
+            "status": "working",
+            "recordKey": "pricing-limit-batch",
+            "observedAt": "2026-12-16",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Saved results in history",
+              "—",
+              "200",
+              "2,000"
+            ],
+            "status": "working",
+            "recordKey": "pricing-limit-history",
+            "observedAt": "2026-12-16",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Export results",
+              "—",
+              "TXT, PDF, CSV",
+              "TXT, PDF, CSV"
+            ],
+            "status": "working",
+            "recordKey": "pricing-limit-export",
+            "observedAt": "2026-12-16",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Detector",
+              "Standard",
+              "Stronger",
+              "All models, incl. the largest"
+            ],
+            "status": "working",
+            "recordKey": "pricing-detector",
+            "observedAt": "2026-12-16",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Sign-up",
+              "Not needed",
+              "Needed",
+              "Needed"
+            ],
+            "status": "working",
+            "recordKey": "pricing-signup",
+            "observedAt": "2026-12-16",
+            "sourceUrl": "https://site.example/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "What to know before you pay."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does the free plan include?",
+      "answer": "Free checks run in your browser with no sign-up and no card, and the plan never expires. Paid tiers add longer checks, batch files, saved history, export and a stronger detector when you need them. See the [terms](/terms/) and [privacy policy](/privacy/) for the details."
+    },
+    {
+      "question": "How does the $1 first month work?",
+      "answer": "New customers get the Pro plan for $1 for the first month, then it renews at $9.99 a month. Cancel before the first month ends and you only pay the $1. The offer is for first-time buyers only."
+    },
+    {
+      "question": "Can I cancel anytime?",
+      "answer": "Yes. Cancel in your account and the plan keeps working until the end of the period you already paid for. You won't be charged again after that."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "The refund window and how to ask for one are on the [refund policy](/refund/). If a result looked wrong or a charge seems off, write through the [contact form](/contact/) and we'll look into it."
+    },
+    {
+      "question": "Is there an annual plan?",
+      "answer": "Yes. The yearly plan bills once a year and comes to less than twelve monthly payments. You can switch between monthly and yearly billing at renewal."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "@id": "https://site.example/pricing/#product",
+        "name": "AI Checker",
+        "description": "Free AI text detector with paid tiers for longer checks, batches, history, export and a stronger detector.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "0",
+          "highPrice": "19.99",
+          "offerCount": 5
+        },
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/pricing/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does the free plan include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free checks run in your browser with no sign-up and no card, and the plan never expires."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the $1 first month work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New customers get the Pro plan for $1 for the first month, then it renews at $9.99 a month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel anytime?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Cancel in your account and the plan keeps working until the end of the period you already paid for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do refunds work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The refund window and how to ask for one are on the refund policy page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there an annual plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The yearly plan bills once a year and comes to less than twelve monthly payments."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

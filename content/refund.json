@@ -1,0 +1,33 @@
+{
+  "title": "Refund policy — AI Checker",
+  "description": "How refunds and cancellations work for AI Checker's paid plans: cancel any time, keep access to the end of your period, and when you can get a refund.",
+  "h1": "Refund policy",
+  "heroText": "The free tier costs nothing. The paid plans, Pro and Studio, are billed monthly or yearly, and this policy covers what happens when you cancel or ask for a refund.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancel",
+      "title": "Cancelling your plan",
+      "body": "Cancel any time from your account. When you cancel, you keep full access until the end of the period you already paid for, and you are not charged again after it."
+    },
+    {
+      "id": "first-month",
+      "title": "The $1 first month",
+      "body": "The first month of a monthly plan costs $1 for new customers. That is the price of that month, not a trial, and after it the regular price applies until you cancel. [See the plans and their limits](/pricing/)."
+    },
+    {
+      "id": "request-refund",
+      "title": "Requesting a refund",
+      "body": "If a charge was made by mistake, the checkout failed on our side, or a plan did not work as described, [write to us](/contact/) through the contact form. Include the email you signed in with, the plan you bought, and what went wrong. We review each request and, when a charge was wrong, return it to the card that was charged."
+    },
+    {
+      "id": "next",
+      "title": "Still deciding",
+      "body": "If you are not sure whether a paid plan is worth it, [try the free checker](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

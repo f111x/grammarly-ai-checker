@@ -1,0 +1,16 @@
+{
+  "name": "AI Checker",
+  "short_name": "AI Checker",
+  "description": "Paste your text and get an AI probability score with per-sentence flags and reasons. Free, no sign-up, runs in your browser, English only.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e141d",
+  "theme_color": "#0e141d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
