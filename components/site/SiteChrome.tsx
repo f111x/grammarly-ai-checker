@@ -53,13 +53,11 @@ function brandImage(logo: string | null | undefined) {
   return <img className="brand-logo" src={logo} alt="" width={30} height={30} />;
 }
 
-export function SiteHeader({
-  config,
-  strings,
-}: {
-  config: SiteConfig;
-  strings: UiStrings;
-}) {
+export function SiteHeader({ config }: { config: SiteConfig }) {
+  // The chrome is a client component: it takes its words from lib/ui-strings
+  // itself, because the strings object carries functions that cannot cross
+  // from a server component into a client one.
+  const strings = uiStringsFor("en");
   const pathname = usePathname() ?? "/";
   const [open, setOpen] = useState(false);
   const brand = config.brandName ?? strings.chrome.brand;
@@ -68,7 +66,7 @@ export function SiteHeader({
   const navGroups: { label: string; items: NavEntry[] }[] =
     config.navGroups ?? [];
   const headerActions: NavEntry[] = config.navMore ?? [];
-  const footerHint = footerHint(strings);
+  const footerHintText = footerHint(strings);
 
   const navRow = (
     <>
@@ -174,7 +172,7 @@ export function SiteHeader({
                 {item.label}
               </Link>
             ))}
-            <p className="site-menu-brand">{footerHint}</p>
+            <p className="site-menu-brand">{footerHintText}</p>
           </div>
         </nav>
       )}
@@ -186,13 +184,8 @@ function footerHint(strings: UiStrings): string {
   return strings.tool.readyLabel;
 }
 
-export function SiteFooter({
-  config,
-  strings,
-}: {
-  config: SiteConfig;
-  strings: UiStrings;
-}) {
+export function SiteFooter({ config }: { config: SiteConfig }) {
+  const strings = uiStringsFor("en");
   const logo = brandImage(config.brandLogo);
   const groups = config.footerGroups ?? [];
   const tagline = strings.chrome.footerTagline;

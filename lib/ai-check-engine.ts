@@ -19,6 +19,22 @@ export const THRESHOLD = 50;
 /** How far on either side of the threshold the verdict stays "mixed". */
 const UNCERTAIN_BAND = 10;
 
+// --------------------------------------------------------------------------
+// The ONNX Runtime WASM engine
+//
+// The browser engine this detector falls back to (no WebGPU) is onnxruntime-web's
+// WASM build. The bundler copies it into the site's own output, but at 26.9 MB it
+// exceeds the deploy's 25 MiB per-file limit, so it is never shipped: it is
+// fetched at run time from a CORS-enabled CDN pinned to the exact onnxruntime-web
+// version this repository installs, and the bytes are checked against the pinned
+// identity below before the engine is trusted with them.
+const ORT_WASM_VERSION = "1.31.0-dev.20260914-8d85527a0";
+const ORT_WASM_FILE = "ort-wasm-simd-threaded.asyncify.wasm";
+const ORT_WASM_URL = `https://cdn.jsdelivr.net/npm/onnxruntime-web@${ORT_WASM_VERSION}/dist/${ORT_WASM_FILE}`;
+/** Byte length and sha256 of ORT_WASM_URL, so a CDN change is refused, not run. */
+const ORT_WASM_BYTES = 26861777;
+const ORT_WASM_SHA256 = "49871f5a4409519797e127440868a6d1923339d9185907f301a5b2a1d90af082";
+
 /** Free tier: a single check, up to this many characters of prose. */
 export const FREE_MAX_CHARS = 20000;
 
@@ -143,7 +159,20 @@ interface TransformerLib {
     model: string,
     options?: Record<string, unknown>,
   ) => Promise<DetectorLike>;
-  env: { allowLocalModels?: boolean; useBrowserCache?: boolean };
+  env: {
+    allowLocalModels?: boolean;
+    useBrowserCache?: boolean;
+    backends?: {
+      onnx?: {
+        versions?: { web?: string };
+        wasm?: {
+          wasmBinary?: Uint8Array;
+          wasmPaths?: { wasm?: string; mjs?: string };
+          [key: string]: unknown;
+        };
+      };
+    };
+  };
 }
 
 let libraryPromise: Promise<TransformerLib> | null = null;

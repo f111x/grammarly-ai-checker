@@ -5,36 +5,10 @@
   "heroText": "Plans for students, teachers and writers who check text before they submit, grade or publish. The free plan runs in your browser; the paid tiers add longer checks, batch files, saved history, export and the strongest detector. Cancel anytime, secure checkout. [Run a free check](/).",
   "ctas": [
     {
-      "label": "Start with Pro",
-      "href": "/pricing/",
+      "label": "Run a free check",
+      "href": "/",
       "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Start with Studio",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio-annual",
-      "provider": "stripe"
+      "action": "link"
     }
   ],
   "sections": [
