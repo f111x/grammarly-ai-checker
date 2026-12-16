@@ -1,0 +1,209 @@
+{
+  "title": "Grammarly AI Checker — Free AI Text Detector",
+  "description": "A free Grammarly AI checker that runs in your browser: paste text and get an AI probability score with per-sentence flags — no sign-up, no upload.",
+  "h1": "Free AI checker with per-sentence flags",
+  "heroText": "Paste up to 20,000 characters and get one overall AI probability score, with a flag on every sentence and its own score against the threshold. This free Grammarly AI checker runs in your browser, so nothing is uploaded — no sign-up, no account, no charge for a free check.",
+  "ctas": [
+    {
+      "label": "Check my text",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool-overview",
+      "title": "What the checker gives you",
+      "body": "The free tool reads your text in your browser and returns one overall AI probability score, plus a mark on every sentence that reads as AI-written.",
+      "items": [
+        {
+          "title": "One overall score",
+          "body": "The overall AI probability tells you how much of the whole text reads as AI-written, from 0 to 100. Use it to decide whether a closer look is worth it."
+        },
+        {
+          "title": "Which lines to rewrite",
+          "body": "Every sentence is scored, and the ones that read as AI-written are flagged, so you know which lines to revise before you submit or publish."
+        },
+        {
+          "title": "English-trained",
+          "body": "The detector is trained on English text. Results for other languages are less reliable, and the tool says so rather than guessing."
+        },
+        {
+          "title": "Free without an account",
+          "body": "Free checks need no sign-up and no card. Longer documents, batch files and saved history are on the [paid plans](/pricing/). [GPTZero](https://gptzero.me/pricing) needs a free account before its higher limits unlock."
+        },
+        {
+          "title": "No stored results",
+          "body": "Checks are not saved on our servers. If you want to keep a result, copy it yourself before you leave the page."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Paste, run, read: the tool does three things, all in your browser, with nothing uploaded and no account needed.",
+      "steps": [
+        {
+          "title": "Paste your text",
+          "body": "Paste up to the free limit into the box, or open a text file from your device. The model loads once and stays ready for the next check."
+        },
+        {
+          "title": "Run the detector",
+          "body": "The model scores every sentence and returns the overall AI probability in a few seconds. On a phone it may take a little longer, but the result is the same."
+        },
+        {
+          "title": "Read the flags",
+          "body": "Sentences above the threshold are flagged, each with its own score. Rewrite the lines that matter, then check again — the model stays loaded."
+        }
+      ]
+    },
+    {
+      "id": "what-it-cannot-do",
+      "title": "What the checker does not do",
+      "body": "An AI detector gives a probability, not proof. Be careful with what you conclude.",
+      "items": [
+        {
+          "title": "Not proof",
+          "body": "A low score is not proof a human wrote it, and a high score is not proof it was AI. The model compares patterns, not intent."
+        },
+        {
+          "title": "Not for high-stakes decisions alone",
+          "body": "Don't use one score as the sole basis for a grade, a job decision or an accusation. The [terms](/terms/) say what the detector is and is not."
+        },
+        {
+          "title": "Not a plagiarism checker",
+          "body": "It does not compare your text to other documents. Plagiarism checking is a different job with different tools."
+        },
+        {
+          "title": "Not a bypass tool",
+          "body": "It does not make AI text look human-written, and it won't help anyone disguise AI text to pass a detector."
+        },
+        {
+          "title": "Accuracy claims are theirs",
+          "body": "Some detectors publish an accuracy figure of their own. [ZeroGPT](https://www.zerogpt.com/pricing) reports one; that is its own claim, not a measurement this site makes."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Short answers to what people ask before they use the checker."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is AI Checker free to use?",
+      "answer": "Yes. Free checks run in your browser with no sign-up and no card, and the free plan never expires. Paid tiers add longer checks, batch files, saved history, export and a stronger detector when you need them."
+    },
+    {
+      "question": "Does my text get uploaded?",
+      "answer": "No. The detector runs in your browser, so nothing is uploaded and nothing is kept after the check. The [privacy policy](/privacy/) and [cookie policy](/cookies/) have the details."
+    },
+    {
+      "question": "How accurate is it?",
+      "answer": "It returns an AI probability per sentence, not a verdict. Every detector can miss or mislabel, especially on formal or formulaic human writing. Treat the score as a signal and judge for yourself."
+    },
+    {
+      "question": "How long does a check take?",
+      "answer": "Usually a few seconds once the model has loaded. The first check loads the model and can take longer."
+    },
+    {
+      "question": "Is it the same as Grammarly's checker?",
+      "answer": "No. AI Checker is an independent site and is not affiliated with Grammarly. [Grammarly's detector](https://www.grammarly.com/ai-detector) needs an account; this one runs in your browser with no sign-up. See the [terms](/terms/) for the independence statement."
+    },
+    {
+      "question": "Can I use it before Turnitin?",
+      "answer": "Many students and writers review their work with a detector before they submit. AI Checker gives you a quick read on your own text; it is not a substitute for the system your school or publisher uses."
+    },
+    {
+      "question": "What if the result looks wrong?",
+      "answer": "Write to us through the [contact form](/contact/) with the text you checked and the score you expected. One check is a signal, not a ruling."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#software-application",
+        "name": "AI Checker",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "description": "Free AI text detector that returns an overall AI probability score with per-sentence flags, running in the browser.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is AI Checker free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Free checks run in your browser with no sign-up and no card, and the free plan never expires. Paid tiers add longer checks, batch files, saved history, export and a stronger detector when you need them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my text get uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The detector runs in your browser, so nothing is uploaded and nothing is kept after the check."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It returns an AI probability per sentence, not a verdict. Every detector can miss or mislabel, especially on formal or formulaic human writing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a check take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually a few seconds once the model has loaded. The first check loads the model and can take longer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it the same as Grammarly's checker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. AI Checker is an independent site and is not affiliated with Grammarly. Grammarly's detector needs an account; this one runs in your browser with no sign-up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it before Turnitin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many students and writers review their work with a detector before they submit. AI Checker gives you a quick read on your own text; it is not a substitute for the system your school or publisher uses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the result looks wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write to us through the contact form with the text you checked and the score you expected. One check is a signal, not a ruling."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
