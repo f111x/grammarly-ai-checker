@@ -4,7 +4,7 @@
 
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useRef, useState, type ReactNode } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { ToolFrame } from "@/components/Layout";
 import { CopySections } from "@/lib/copy-sections";
@@ -23,7 +23,7 @@ import type { NativeRouteProps } from "./registry";
 type State = "idle" | "working" | "result" | "error";
 type Progress = { stage: ProgressStage; percent: number | null; detail: string };
 
-function AiCheckTool({ strings }: { strings: UiStrings }) {
+function AiCheckTool({ strings, title, lede }: { strings: UiStrings; title: ReactNode; lede: ReactNode }) {
   const t = strings.tool;
   const [text, setText] = useState("");
   const [state, setState] = useState<State>("idle");
@@ -137,8 +137,16 @@ function AiCheckTool({ strings }: { strings: UiStrings }) {
     : [];
 
   return (
-    <ToolFrame
-      id="checker-tool"
+    <section
+      className="site-container checker-hero"
+      data-capability="ai-check"
+      data-operation="ai-check"
+      data-state={state}
+      data-error={state === "error" ? code : undefined}
+    >
+      <h1 className="checker-h1">{title}</h1>
+      <ToolFrame
+        id="checker-tool"
       label={t.ariaLabel}
       state={state}
       error={state === "error" ? code : undefined}
@@ -291,7 +299,9 @@ function AiCheckTool({ strings }: { strings: UiStrings }) {
           </div>
         </section>
       )}
-    </ToolFrame>
+      </ToolFrame>
+      <p className="checker-lede">{lede}</p>
+    </section>
   );
 }
 
@@ -304,11 +314,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <SiteHeader config={config} />
 
       <main id="main" className="site-main">
-        <section className="site-container checker-hero" id="checker-tool">
-          <h1 className="checker-h1">{content.h1}</h1>
-          <AiCheckTool strings={strings} />
-          <p className="checker-lede">{renderCopy(content.heroText)}</p>
-        </section>
+        <AiCheckTool strings={strings} title={content.h1} lede={renderCopy(content.heroText)} />
 
         <div className="checker-copy">
           <CopySections sections={sections} faq={content.faq} />

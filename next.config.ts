@@ -1,4 +1,12 @@
+import { dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 import type { NextConfig } from "next";
+
+// The Turbopack root must be the project root (where app/ and pages/ live), never
+// the process's working directory: a runner that invokes the build from another
+// directory (e.g. the user's home, which holds an unrelated package-lock.json)
+// otherwise leaves Next unable to find the app directory. Anchor it to the config.
+const projectRoot = dirname(fileURLToPath(import.meta.url));
 
 const nextConfig: NextConfig = {
   output: "export",
@@ -7,7 +15,7 @@ const nextConfig: NextConfig = {
   // the engine, so the exported file layout has to match them exactly.
   trailingSlash: true,
   turbopack: {
-    root: process.cwd(),
+    root: projectRoot,
   },
   experimental: {
     cpus: 2,
