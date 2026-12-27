@@ -1,0 +1,45 @@
+{
+  "title": "AI Checker Terms of Service",
+  "description": "The terms for using AI Checker: acceptable use, what the detector is and is not, our liability, and that this site is independent of the brands it names.",
+  "h1": "Terms of Service",
+  "heroText": "By using AI Checker you agree to these terms. Read them before you rely on a result.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "using-the-tool",
+      "title": "Using the tool",
+      "body": "Paste only text you have the right to check. Don't use the tool to harass anyone, to decide a grade or a job on one score alone, or to help anyone pass off AI text as their own."
+    },
+    {
+      "id": "what-the-detector-is",
+      "title": "What the detector is",
+      "body": "AI Checker returns an AI probability, not proof. It is not guaranteed accurate and is not a substitute for a school's or publisher's own process. Use a score as a signal, not as the sole basis for a decision."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The tool is provided as it is. To the extent the law allows, AI Checker is not liable for decisions made from its output, or for the text you paste into it."
+    },
+    {
+      "id": "cancelling-and-refunds",
+      "title": "Cancelling and refunds",
+      "body": "Plans renew until you cancel. Cancel anytime and the plan keeps working to the end of the period you paid for. Refunds follow the [refund policy](/refund/). The [pricing](/pricing/) page shows what each plan costs."
+    },
+    {
+      "id": "independent-and-unaffiliated",
+      "title": "Independent and unaffiliated",
+      "body": "AI Checker is an independent site and is not affiliated with, endorsed by or sponsored by Grammarly, GPTZero, ZeroGPT, Turnitin or any other brand it may name. Those names are the trademarks of their owners and are used only to describe what visitors search for and compare."
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "body": "Questions about these terms are welcome through the [contact form](/contact/). The [privacy policy](/privacy/) covers your data."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AI Checker Terms of Service",
+    "url": "https://site.example/terms/"
+  }
+}

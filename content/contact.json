@@ -1,0 +1,59 @@
+{
+  "title": "Contact AI Checker — Send a Message",
+  "description": "Send a message about a result that looks wrong, a missing feature, a billing question or a privacy request. Tell us what you did, what you saw and what you expected.",
+  "h1": "Contact AI Checker",
+  "heroText": "Use the form to write to us. Tell us what you were doing, what you saw and what you expected, and include the address you would like a reply at.",
+  "ctas": [
+    {
+      "label": "Send message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "A few details help us act on your message.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Paste the text you checked and the score you expected, and we will run it again and compare. [Run the checker](/)."
+        },
+        {
+          "title": "A missing feature or a paid plan",
+          "body": "Name the plan and what you were trying to do. Refunds follow the [refund policy](/refund/), and the [plans](/pricing/) page shows what each tier adds."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say which data you want removed and we will confirm once it is done. The [privacy policy](/privacy/) explains what we hold."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What this site can't help with",
+      "body": "A few things are outside what this tool does.",
+      "items": [
+        {
+          "title": "Plagiarism checking",
+          "body": "AI Checker does not compare your text against other documents."
+        },
+        {
+          "title": "Making text pass a detector",
+          "body": "We do not help rewrite or disguise AI-written text to avoid detection."
+        },
+        {
+          "title": "Other sites' accounts",
+          "body": "We cannot access your Grammarly, GPTZero or Turnitin account; those are their own services. See the [terms](/terms/) for what this site is."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact AI Checker",
+    "url": "https://site.example/contact/"
+  }
+}

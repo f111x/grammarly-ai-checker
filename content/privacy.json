@@ -1,0 +1,83 @@
+{
+  "title": "AI Checker Privacy Policy",
+  "description": "What AI Checker does with the text you check, your account email and your payment details, and the rights you have over them.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what AI Checker processes, who processes it, how long it is kept, and the rights you have over it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-it-processes",
+      "title": "What AI Checker processes",
+      "body": "Three kinds of data pass through the site.",
+      "items": [
+        {
+          "title": "The text you check",
+          "body": "The detector reads it in your browser. It is not uploaded and is not kept after the check unless you save it yourself."
+        },
+        {
+          "title": "Your account email",
+          "body": "Used for sign-in, purchases and the receipts and notices that go with them, for as long as the account is open."
+        },
+        {
+          "title": "Payment details",
+          "body": "Handled by the payment provider and never by this site."
+        }
+      ]
+    },
+    {
+      "id": "who-processes-it",
+      "title": "Who processes it",
+      "body": "The data is processed in two places.",
+      "items": [
+        {
+          "title": "Your browser",
+          "body": "The detector runs entirely on your device, so the text you check never leaves it."
+        },
+        {
+          "title": "Sign-in and payment providers",
+          "body": "They handle the account email and payment details under their own policies."
+        }
+      ]
+    },
+    {
+      "id": "how-long-it-is-kept",
+      "title": "How long it is kept",
+      "body": "Each kind of data has its own term.",
+      "items": [
+        {
+          "title": "Text you check",
+          "body": "Not kept after the request unless you save it yourself."
+        },
+        {
+          "title": "Account email",
+          "body": "While the account is open, then deleted on request."
+        },
+        {
+          "title": "Payment details",
+          "body": "Held by the payment provider for as long as its policy requires."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "Ask for a copy or deletion of your data through the [contact form](/contact/), and withdraw any consent by clearing this site's cookies in your browser. The [terms](/terms/) and [cookie policy](/cookies/) have the details."
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "body": "Questions about this policy are welcome through the [contact form](/contact/). For what each plan costs and includes, see the [pricing page](/pricing/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AI Checker Privacy Policy",
+    "url": "https://site.example/privacy/"
+  }
+}
