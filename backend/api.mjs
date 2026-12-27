@@ -113,5 +113,15 @@ export async function handleApiRoute(request, env, ctx) {
 
   if (path === "/api/_site/contact" && get("POST")) return await contactMessage(request, env);
 
+  // The measurement kit reports events here (page_view, task_start, task_complete,
+  // export, paywall_shown…): a fire-and-forget POST. The site has no event store of
+  // its own, so acknowledge the delivery and drain the body rather than letting it
+  // fall through to the assets layer. The kit never reads a body back (it cancels
+  // the response body), so 204 with no body is the honest, light answer.
+  if (path === "/api/_site/events" && get("POST")) {
+    await request.body?.cancel().catch(() => {});
+    return new Response(null, { status: 204 });
+  }
+
   return null;
 }

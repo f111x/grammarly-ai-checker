@@ -198,8 +198,8 @@ function AiCheckTool({ strings, title, lede }: { strings: UiStrings; title: Reac
         <button
           type="button"
           className="ss-primary checker-start"
-          aria-disabled={!ready}
           data-tool-action="run"
+          data-jtbd-action="run"
           onClick={run}
         >
           {state === "working" ? t.workingHeading : ready ? t.readyLabel : t.notReadyLabel}
