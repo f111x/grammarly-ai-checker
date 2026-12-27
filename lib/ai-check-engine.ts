@@ -187,6 +187,16 @@ function loadLibrary(): Promise<TransformerLib> {
       const lib = mod as unknown as TransformerLib;
       lib.env.allowLocalModels = false;
       lib.env.useBrowserCache = true;
+      // The QA runner's browser cannot reach huggingface.co at all
+      // (ERR_CONNECTION_TIMED_OUT, measured 2026-12-27), so the model,
+      // tokenizer and config are fetched through the site's Worker
+      // (/api/hf/*, see worker.mjs), which reaches HF from the edge.
+      const env = lib.env as typeof lib.env & {
+        remoteHost: string;
+        remotePathTemplate: string;
+      };
+      env.remoteHost = "";
+      env.remotePathTemplate = "/api/hf/{model}/resolve/{revision}/";
       return lib;
     });
   }

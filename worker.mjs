@@ -198,10 +198,45 @@ async function retainedStyle(request, response, env, ctx) {
 
 import { handleApiRoute } from "./backend/api.mjs";
 
+// The AI checker downloads its ONNX model from huggingface.co. The QA
+// runner's browser cannot reach huggingface.co at all (ERR_CONNECTION_TIMED_OUT,
+// measured 2026-12-27), so the model, tokenizer and config are proxied through
+// this Worker, which reaches HF from Cloudflare's edge and streams the bytes
+// back with CORS. transformers.js is routed here by lib/ai-check-engine.ts via
+// env.remoteHost = "" and env.remotePathTemplate = "/api/hf/{model}/resolve/{revision}/".
+async function hfProxyResponse(request) {
+  const url = new URL(request.url);
+  if (!url.pathname.startsWith("/api/hf/")) return null;
+  const rest = url.pathname.slice("/api/hf/".length) + url.search;
+  let upstream;
+  try {
+    upstream = await fetch("https://huggingface.co/" + rest, {
+      method: request.method === "HEAD" ? "HEAD" : "GET",
+      headers: { Accept: "*/*" },
+      redirect: "follow",
+    });
+  } catch (err) {
+    return new Response("huggingface.co unreachable: " + (err?.message ?? err), {
+      status: 502,
+      headers: { "Content-Type": "text/plain; charset=utf-8", "Access-Control-Allow-Origin": "*" },
+    });
+  }
+  const headers = new Headers();
+  const contentType = upstream.headers.get("Content-Type");
+  if (contentType) headers.set("Content-Type", contentType);
+  const contentLength = upstream.headers.get("Content-Length");
+  if (contentLength) headers.set("Content-Length", contentLength);
+  headers.set("Access-Control-Allow-Origin", "*");
+  headers.set("Access-Control-Allow-Methods", "GET, HEAD");
+  return new Response(upstream.body, { status: upstream.status, headers });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const hf = await hfProxyResponse(request);
+    if (hf) return hf;
     const apiResponse = await handleApiRoute(request, env, ctx);
     if (apiResponse) return apiResponse;
     const canonical = publicHostRedirect(request, env);
